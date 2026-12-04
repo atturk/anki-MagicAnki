@@ -1,0 +1,8 @@
+{
+  "package": "magic_anki",
+  "name": "MagicAnki - Magic Mouse Remote & Gestures",
+  "min_point_version": 231000,
+  "max_point_version": 269999,
+  "human_version": "0.1.0",
+  "homepage": "https://github.com/atturk/anki-MagicAnki"
+}

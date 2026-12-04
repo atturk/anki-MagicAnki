@@ -1,0 +1,71 @@
+name: Build and Release MagicAnki
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate source files
+        run: |
+          python -m py_compile src/*.py scripts/build.py
+          if [ -f src/meta.json ] || [ -d src/__pycache__ ]; then
+            echo "Error: runtime files found inside src/"
+            exit 1
+          fi
+
+      - name: Determine package version
+        id: meta
+        run: |
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            VERSION="${GITHUB_REF_NAME#v}"
+          else
+            VERSION=$(python -c 'import json; print(json.load(open("src/manifest.json"))["human_version"])')
+          fi
+          echo "version=${VERSION}" >> "${GITHUB_OUTPUT}"
+
+      - name: Build .ankiaddon package
+        run: |
+          python scripts/build.py --version "${{ steps.meta.outputs.version }}"
+          python -m zipfile -l "dist/MagicAnki-${{ steps.meta.outputs.version }}.ankiaddon"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MagicAnki-${{ steps.meta.outputs.version }}.ankiaddon
+          path: dist/MagicAnki-${{ steps.meta.outputs.version }}.ankiaddon
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          ASSET="dist/MagicAnki-${{ steps.meta.outputs.version }}.ankiaddon"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${ASSET}" --clobber
+          else
+            gh release create "${TAG}" "${ASSET}" \
+              --title "MagicAnki ${TAG}" \
+              --generate-notes
+          fi

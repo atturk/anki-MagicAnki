@@ -1,0 +1,300 @@
+{
+  "enabled": true,
+  "toggle_shortcut": "Ctrl+Shift+M",
+  "split_review_question_answer": false,
+  "block_native_scroll": false,
+  "intercept_magic_mouse_clicks": true,
+  "disable_in_text_inputs": true,
+  "show_hud": true,
+  "hud_show_bg": true,
+  "hud_bg_color": "#202024",
+  "hud_text_color": "#ffffff",
+  "hud_font_size": 18,
+  "hud_duration_ms": 900,
+  "hud_position": "bottom",
+  "enabled_screens": {
+    "review": true,
+    "review_question": true,
+    "review_answer": true,
+    "overview": true,
+    "deckBrowser": true,
+    "browser": true
+  },
+  "calibration": {
+    "combo_window_ms": 320,
+    "tap_max_duration_ms": 240,
+    "hold_min_duration_ms": 550,
+    "tap_max_move": 0.09,
+    "swipe_min_distance": 0.14,
+    "front_y_split": 0.54,
+    "apple_y_split": 0.22,
+    "left_x_split": 0.36,
+    "right_x_split": 0.64
+  },
+  "profiles": {
+    "review": [
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "Space",
+        "anki_action": "",
+        "description": "Mostra risposta / Good",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+Z",
+        "anki_action": "",
+        "description": "Annulla",
+        "hud": "Annulla"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_ABOVE_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Y",
+        "anki_action": "",
+        "description": "Sincronizza",
+        "hud": "Sincronizza"
+      },
+      {
+        "enabled": false,
+        "gesture": "1F_SWIPE_DOWN",
+        "action_type": "shortcut",
+        "shortcut": "-",
+        "anki_action": "",
+        "description": "Seppellisci carta",
+        "hud": "Seppellita"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "1",
+        "anki_action": "",
+        "description": "Rispondi Again (1)",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "2",
+        "anki_action": "",
+        "description": "Rispondi Hard (2)",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_CLICK_MIDDLE",
+        "action_type": "shortcut",
+        "shortcut": "Shift+1",
+        "anki_action": "",
+        "description": "Sospendi carta",
+        "hud": "Sospesa"
+      },
+      {
+        "enabled": false,
+        "gesture": "1F_CLICK_ABOVE_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Shift+1",
+        "anki_action": "",
+        "description": "Sospendi carta",
+        "hud": "Sospesa"
+      },
+      {
+        "enabled": false,
+        "gesture": "1F_TAP_ON_APPLE + 1F_TAP_ON_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+1",
+        "anki_action": "",
+        "description": "Bandierina rossa",
+        "hud": "Flag rossa"
+      }
+    ],
+    "review_question": [
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "Space",
+        "anki_action": "",
+        "description": "Mostra risposta",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+Z",
+        "anki_action": "",
+        "description": "Annulla",
+        "hud": "Annulla"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_CLICK_MIDDLE",
+        "action_type": "shortcut",
+        "shortcut": "Shift+1",
+        "anki_action": "",
+        "description": "Sospendi carta",
+        "hud": "Sospesa"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_ABOVE_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Y",
+        "anki_action": "",
+        "description": "Sincronizza",
+        "hud": "Sincronizza"
+      }
+    ],
+    "review_answer": [
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "Space",
+        "anki_action": "",
+        "description": "Rispondi Good (3)",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+Z",
+        "anki_action": "",
+        "description": "Annulla",
+        "hud": "Annulla"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "1",
+        "anki_action": "",
+        "description": "Rispondi Again (1)",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "2",
+        "anki_action": "",
+        "description": "Rispondi Hard (2)",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_CLICK_MIDDLE",
+        "action_type": "shortcut",
+        "shortcut": "Shift+1",
+        "anki_action": "",
+        "description": "Sospendi carta",
+        "hud": "Sospesa"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_ABOVE_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Y",
+        "anki_action": "",
+        "description": "Sincronizza",
+        "hud": "Sincronizza"
+      }
+    ],
+    "browser": [
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_UP",
+        "action_type": "shortcut",
+        "shortcut": "Up",
+        "anki_action": "",
+        "description": "Carta precedente",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_DOWN",
+        "action_type": "shortcut",
+        "shortcut": "Down",
+        "anki_action": "",
+        "description": "Carta successiva",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_ABOVE_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+J",
+        "anki_action": "",
+        "description": "Sospendi / Riattiva carta",
+        "hud": "Sospesa"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_CLICK_MIDDLE",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+J",
+        "anki_action": "",
+        "description": "Sospendi / Riattiva carta",
+        "hud": "Sospesa"
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "Ctrl+Z",
+        "anki_action": "",
+        "description": "Annulla",
+        "hud": "Annulla"
+      }
+    ],
+    "overview": [
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "Space",
+        "anki_action": "",
+        "description": "Inizia studio",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_RIGHT",
+        "action_type": "shortcut",
+        "shortcut": "D",
+        "anki_action": "",
+        "description": "Torna ai mazzi",
+        "hud": ""
+      }
+    ],
+    "deckBrowser": [
+      {
+        "enabled": true,
+        "gesture": "1F_SWIPE_LEFT",
+        "action_type": "shortcut",
+        "shortcut": "Space",
+        "anki_action": "",
+        "description": "Apri mazzo",
+        "hud": ""
+      },
+      {
+        "enabled": true,
+        "gesture": "1F_TAP_ABOVE_APPLE",
+        "action_type": "shortcut",
+        "shortcut": "Y",
+        "anki_action": "",
+        "description": "Sincronizza",
+        "hud": "Sincronizza"
+      }
+    ]
+  }
+}
