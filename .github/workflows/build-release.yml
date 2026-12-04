@@ -28,11 +28,11 @@ jobs:
 
       - name: Validate source files
         run: |
-          python -m py_compile src/*.py scripts/build.py
           if [ -f src/meta.json ] || [ -d src/__pycache__ ]; then
             echo "Error: runtime files found inside src/"
             exit 1
           fi
+          python -B -m py_compile src/*.py scripts/build.py
 
       - name: Determine package version
         id: meta
